@@ -85,7 +85,7 @@ img { display: block; width: 100%; max-width: 100%; height: auto; }
   display: grid;
   min-height: 100svh;
   place-items: center;
-  padding: 5rem 1rem 4rem;
+  padding: clamp(6.25rem, 8vw, 7rem) 1rem 4rem;
   overflow: hidden;
   isolation: isolate;
   background:
@@ -105,8 +105,33 @@ img { display: block; width: 100%; max-width: 100%; height: auto; }
   transform: scale(1.12);
 }
 
+.hero-content {
+  display: grid;
+  width: min(1500px, 94vw, 100%);
+  gap: clamp(.8rem, 1.4vw, 1.25rem);
+}
+
+.festival-laurels {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  align-items: center;
+  justify-items: center;
+  gap: 1rem;
+}
+
+.festival-laurel {
+  width: auto;
+  height: clamp(4rem, 7vw, 6.25rem);
+  object-fit: contain;
+}
+
+.festival-laurel-gold {
+  height: clamp(4.5rem, 7.8vw, 7rem);
+  mix-blend-mode: screen;
+}
+
 .poster-frame {
-  width: min(1500px, 94vw);
+  width: 100%;
   border: 1px solid rgba(255,255,255,.2);
   box-shadow: 0 2rem 7rem rgba(0,0,0,.78), 0 0 0 8px rgba(0,0,0,.25);
 }
@@ -228,7 +253,8 @@ h2 { font-size: clamp(3.25rem, 9vw, 8rem); }
 .screening-details p:last-child { margin: .5rem 0 0; color: var(--muted); }
 
 .follow-section { text-align: center; background: linear-gradient(135deg, #15120f, #0b1212); }
-.follow-section h2 { max-width: 1000px; margin: 0 auto; }
+.follow-section h2 { max-width: 1300px; margin: 0 auto; font-size: clamp(2.1rem, 7vw, 6.75rem); text-wrap: balance; }
+.follow-section h2 span { display: inline-block; white-space: nowrap; }
 .social-links { display: flex; justify-content: center; gap: 1rem; margin-top: 2.5rem; flex-wrap: wrap; }
 .social-links a { min-width: 180px; padding: 1rem 1.5rem; border: 1px solid var(--line); font-size: .8rem; font-weight: 900; letter-spacing: .14em; text-decoration: none; text-transform: uppercase; }
 .social-links a:hover, .social-links a:focus-visible { border-color: var(--gold); color: var(--gold-bright); }
@@ -248,7 +274,9 @@ h2 { font-size: clamp(3.25rem, 9vw, 8rem); }
   .site-nav { position: absolute; top: 4.3rem; right: 1rem; display: none; min-width: 175px; padding: .5rem; border: 1px solid var(--line); background: rgba(9,9,9,.96); flex-direction: column; gap: 0; }
   .site-nav.is-open { display: flex; }
   .site-nav a { padding: .85rem; }
-  .poster-frame { width: 94vw; }
+  .hero { padding-top: 5.25rem; }
+  .festival-laurel { height: clamp(3.5rem, 16vw, 4.5rem); }
+  .festival-laurel-gold { height: clamp(4rem, 18vw, 5rem); }
   .hero::before { background-image: url("assets/clutch-gang-mobile.jpg"); }
   .scroll-cue { right: 50%; transform: translateX(50%); }
   .story-section { display: block; }
