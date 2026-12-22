@@ -121,12 +121,12 @@ img { display: block; width: 100%; max-width: 100%; height: auto; }
 
 .festival-laurel {
   width: auto;
-  height: clamp(4rem, 7vw, 6.25rem);
+  height: clamp(7.5rem, 14vw, 12.5rem);
   object-fit: contain;
 }
 
 .festival-laurel-gold {
-  height: clamp(4.5rem, 7.8vw, 7rem);
+  height: clamp(8.4rem, 15.7vw, 14rem);
   mix-blend-mode: screen;
 }
 
@@ -275,8 +275,9 @@ h2 { font-size: clamp(3.25rem, 9vw, 8rem); }
   .site-nav.is-open { display: flex; }
   .site-nav a { padding: .85rem; }
   .hero { padding-top: 5.25rem; }
-  .festival-laurel { height: clamp(3.5rem, 16vw, 4.5rem); }
-  .festival-laurel-gold { height: clamp(4rem, 18vw, 5rem); }
+  .festival-laurels { gap: .5rem; }
+  .festival-laurel { height: clamp(5rem, 25vw, 8rem); }
+  .festival-laurel-gold { height: clamp(5.6rem, 28vw, 9rem); }
   .hero::before { background-image: url("assets/clutch-gang-mobile.jpg"); }
   .scroll-cue { right: 50%; transform: translateX(50%); }
   .story-section { display: block; }
