@@ -208,8 +208,9 @@ h2 { font-size: clamp(3.25rem, 9vw, 8rem); }
 
 .coming-soon::after { position: absolute; inset: 0; border-block: 1px solid var(--line); content: ""; pointer-events: none; }
 .coming-soon-inner { position: relative; z-index: 1; }
-.coming-soon h2 { text-shadow: 0 .35rem 2rem rgba(0,0,0,.85); }
+.coming-soon h2 { font-size: clamp(2.5rem, 7vw, 6.5rem); text-wrap: balance; text-shadow: 0 .35rem 2rem rgba(0,0,0,.85); }
 .coming-soon p:not(.eyebrow) { margin: 1.4rem auto 2rem; color: rgba(255,255,255,.78); }
+.coming-soon .festival-followup { font-family: var(--display); font-size: clamp(1.8rem, 4.5vw, 3.5rem); line-height: 1.1; text-transform: uppercase; text-wrap: balance; }
 
 .button {
   display: inline-flex;
